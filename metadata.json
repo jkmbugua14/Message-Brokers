@@ -1,0 +1,5 @@
+{
+  "name": "Kafka Microservices Visualizer",
+  "description": "A simulation and visualization of Spring Boot microservices communicating via Kafka topics.",
+  "requestFramePermissions": []
+}
