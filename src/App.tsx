@@ -121,7 +121,7 @@ export default function App() {
               onClick={() => setActiveTab('code')}
               className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${activeTab === 'code' ? 'bg-zinc-700 text-white shadow-sm' : 'text-zinc-400 hover:text-zinc-200'}`}
             >
-              Source Code
+              Java Source
             </button>
           </nav>
         </div>
